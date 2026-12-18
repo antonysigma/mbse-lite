@@ -12,10 +12,16 @@ xmlns:xsl="http://www.w3.org/1999/XSL/Transform">
   <html>
   <head>
   <title>Product requirements specification</title>
-  <xsl:apply-templates select="." mode="scripts"/>
+  <script>
+// Disable MathJax's automatic equation rendering
+window.MathJax = {
+    startup: {typeset: false},
+};
+  </script>
   <script id="MathJax-script" defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-svg.js">
       <xsl:comment>Dummy comment to defeat XML/XHTML self-pairing tags.</xsl:comment></script>
   </head>
+  <xsl:apply-templates select="." mode="scripts"/>
   <body>
   <section id="abstract">
   <p>This is part 3 of the following series:</p>

@@ -88,12 +88,12 @@ window.getRespecConfig = (copyright_holder: string, local_biblio: dict|null = nu
             renderPlantUML,
             renderIDEF0,
             loadLanguages,
+            renderLatexMath,
         ],
         postProcess: [
             changeCopyright,
             labelSections,
             applyCustomLanguages,
-            renderLatexMath,
         ],
         alternateFormats: [
             {label: 'XML', uri: './main.xml'},

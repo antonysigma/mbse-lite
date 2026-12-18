@@ -29,7 +29,6 @@ code.latex-math {
   display: block;
   margin: 0.5em 0;
   text-align:center;
-  font-size: 120%;
 }
   </style>
   <script src="https://www.w3.org/Tools/respec/respec-w3c" class="remove" defer="defer">
